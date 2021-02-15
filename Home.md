@@ -76,9 +76,9 @@ proxy-settings {
     #
     # Format is "hostname:port"="configName|default"
     virtual-host-configs {
-        "minigames.example.com"=default
-        "skyblock.example.com"=skyblock
-        "survival.example.com"=survival
+        "minigames.example.com:25565"=default
+        "skyblock.example.com:25565"=skyblock
+        "survival.example.com:25565"=survival
     }
 }
 # Do you want the plugin to check for updates on GitHub at launch?
