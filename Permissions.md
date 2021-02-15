@@ -1,0 +1,1 @@
+- `minimotd.admin`: Needed to use `/minimotd reload`
