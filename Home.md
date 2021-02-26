@@ -3,7 +3,7 @@ MiniMOTD uses the HOCON (`.conf`) file format for it's configuration files. A li
 
 ## Basic Configuration
 For basic configuration, we are only concerned with the `main.conf` config file. Here is the default for reference:
-```hocon
+```ini
 # MiniMOTD Main Configuration
 
 # Enable server list icon related features
@@ -66,7 +66,7 @@ player-count-settings {
 ```
 ## Advanced Configuration
 For proxy servers there is more configuration available. In `plugin_settings.conf`, you are able to assign specific MOTD configs (found in the `extra-configs` folder) to specific virtual hosts. The default `plugins_settings.conf` is below for reference.
-```hocon
+```ini
 # MiniMOTD Plugin Configuration
 
 # Settings only applicable when running the plugin on a proxy (Velocity or Waterfall/Bungeecord)
