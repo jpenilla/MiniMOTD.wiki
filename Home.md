@@ -51,6 +51,9 @@ player-count-settings {
         # Enable fake player count feature
         fake-players-enabled=false
     }
+    # Setting this to true will disable the player list hover (same as 'disable-player-list-hover'),
+    # but will also cause the player count to appear as '???'
+    hide-player-count=false
     # Changes the Max Players to be X more than the online players
     # ex: x=3 -> 16/19 players online.
     just-x-more-settings {
