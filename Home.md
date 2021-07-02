@@ -83,6 +83,9 @@ proxy-settings {
         "skyblock.example.com:25565"=skyblock
         "survival.example.com:25565"=survival
     }
+    # Set whether to enable virtual host testing mode.
+    # When enabled, MiniMOTD will print virtual host debug info to the console on each server ping.
+    virtual-host-test-mode=false
 }
 # Do you want the plugin to check for updates on GitHub at launch?
 # https://github.com/jpenilla/MiniMOTD
